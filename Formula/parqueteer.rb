@@ -1,8 +1,8 @@
 class Parqueteer < Formula
   desc "CLI tool for working with Parquet files - query, inspect, and convert with ease"
   homepage "https://github.com/yusukensanta/parqueteer"
-  url "https://github.com/yusukensanta/parqueteer/releases/download/v0.10.201/parqueteer-0.10.201.tgz"
-  sha256 "9140d58d482ca097dd12a2f7fc742c885890f294687109ef6de93f9be696d79e"
+  url "https://github.com/yusukensanta/parqueteer/releases/download/v0.10.203/parqueteer-0.10.203.tgz"
+  sha256 "80713b709561f67150b579966d08a138fdd1bf77cdbf8d6e1abcda2d2b914423"
   license "Apache-2.0"
 
   depends_on "openjdk@21"
